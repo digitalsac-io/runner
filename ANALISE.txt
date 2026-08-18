@@ -1,0 +1,39 @@
+DigiSAC Runner Image - perfil recomendado
+==========================================
+
+Base atual:
+- node:26.7.0-trixie-slim
+- Debian 13 (Trixie)
+- docker:29.7.2-cli
+
+Incluído:
+- Node.js/npm
+- Git/Git LFS
+- Docker CLI
+- Docker Buildx
+- Docker Compose
+- bash/curl/jq/SSH/rsync
+- tar/gzip/xz/zip/unzip/zstd
+- certificados/OpenSSL
+
+Não incluído de propósito:
+- Android SDK
+- Java
+- .NET
+- Go
+- Rust
+- Browsers
+- FFmpeg
+- PM2
+- editores
+- daemon Docker
+- ferramentas cloud genéricas
+
+Objetivo:
+Executar checkout e Actions JavaScript, falar com o Docker-in-Docker externo,
+realizar buildx multiarch AMD64/ARM64 e publicar imagens no registry.
+
+Estratégia de atualização:
+- Dockerfile usa versões explícitas para build reproduzível.
+- Dependabot acompanha atualizações do Node/Debian/Docker.
+- Publicar novas versões da imagem e atualizar o label do Forgejo Runner.

@@ -1,0 +1,5 @@
+runner:
+  capacity: 2
+  labels:
+    - ubuntu-latest:docker://docker.io/digitalsac/digisac-job:1.0.0
+    - digisac-build:docker://docker.io/digitalsac/digisac-job:1.0.0
